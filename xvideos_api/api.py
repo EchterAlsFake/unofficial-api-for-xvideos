@@ -186,6 +186,7 @@ class Video(BaseMedia):
 
     # Optional
     video_id: str | None = None
+    rating: str | None = None
 
     loader_methods: ClassVar[dict[str, str]] = {"html": "_load_html"}
 

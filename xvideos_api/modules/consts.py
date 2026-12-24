@@ -63,6 +63,13 @@ def extractor_profile_json(content: str, base_url: str = "https://www.xvideos.co
             "length": item.get("d"),
             "views": str(item["n"]) if item.get("n") is not None else None,
         })
+        row = results[-1]
+        if item.get("pn"):
+            row["author_name"] = html.unescape(str(item["pn"])).strip()
+        if item.get("pu"):
+            row["author_link"] = urljoin(base_url, item["pu"])
+        if item.get("r") is not None:
+            row["rating"] = str(item["r"])
     return results
 
 

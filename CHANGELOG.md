@@ -1,3 +1,8 @@
+# 3.1.0 — 2026-12-24
+
+- Read `author_name`, `author_link` and `rating` directly from profile JSON. Resolve relative author links against the listing host.
+- Requires `eaf-base-api>=5.1.0`.
+
 # 3.0.0
 
 Release 3.0.0
